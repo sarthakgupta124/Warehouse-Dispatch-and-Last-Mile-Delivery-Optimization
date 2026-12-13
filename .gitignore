@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+/check.ipynb
+
+# Generated data and outputs
+/data/raw/*.csv
+/data/processed/
+/outputs/
+
+# Local project files
+/Step_by_Step_Build_Guide.md
+
+# SQLite and local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
