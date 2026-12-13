@@ -50,7 +50,6 @@ An end-to-end logistics analytics project that uses the Olist Brazilian e-commer
 │   └── config.py
 ├── all_steps.py
 ├── requirements.txt
-└── Step_by_Step_Build_Guide.md
 ```
 
 ## Setup
@@ -138,9 +137,3 @@ The pipeline produces:
 - Power BI-ready tables
 
 Generated databases and files under `data/processed/` and `outputs/` are ignored by Git.
-
-## Notes
-
-- Keep raw Kaggle files out of source control.
-- Do not commit API keys or credentials.
-- The build guide in [`Step_by_Step_Build_Guide.md`](Step_by_Step_Build_Guide.md) explains the project step by step.
